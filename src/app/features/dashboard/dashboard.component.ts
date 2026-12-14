@@ -20,7 +20,7 @@ import { ProgressBarComponent } from '../../shared/components/progress-bar.compo
         </div>
         <div class="d-flex gap-2">
           <a routerLink="/tutorial/reactividad-signals" class="btn btn-sj-outline">¿Cómo funciona en Angular?</a>
-          <button type="button" class="btn btn-outline-danger" (click)="resetDemo()"><i class="bi bi-arrow-counterclockwise me-1"></i>Reiniciar demo</button>
+          <button type="button" class="btn btn-outline-danger" (click)="resetDemo()"><i class="bi bi-arrow-counterclockwise me-1" aria-hidden="true"></i>Reiniciar demo</button>
         </div>
       </div>
 
@@ -69,6 +69,7 @@ import { ProgressBarComponent } from '../../shared/components/progress-bar.compo
               </div>
               <div class="table-responsive">
                 <table class="table table-sm align-middle">
+                  <caption class="visually-hidden">Resumen de ventas por vendedor activo</caption>
                   <thead><tr><th>Vendedor</th><th class="text-end">Asign.</th><th class="text-end">Vend.</th><th class="text-end">%</th></tr></thead>
                   <tbody>
                     @for (seller of sellerRows(); track seller.id) {

@@ -1,6 +1,6 @@
 # Informe de validación funcional y visual
 
-Fecha: 10 de diciembre de 2026.
+Fecha de validación final: 14 de diciembre de 2026.
 
 ## Flujos de gestión comprobados
 
@@ -14,6 +14,10 @@ Se verificaron los 20 capítulos y once demos enlazadas: componentes, binding/ev
 
 Panel comprobado a 1440, 1280, 1024, 768 y 390 px. No hubo desbordamiento horizontal. La navegación completa permanece visible hasta 1024 px; a 768 y 390 px aparece el menú móvil.
 
+## Accesibilidad automatizada
+
+Se añadieron enlace de salto al contenido, `aria-current` en navegación activa, captions accesibles para tablas, foco visible y reducción de movimiento. Axe-core detectó tres contrastes insuficientes de Bootstrap, que se corrigieron. Resultado final: 11/11 vistas sin infracciones WCAG 2.2 A/AA.
+
 ## Evidencias y límites
 
-Las capturas reales están en `docs/screenshots/`; build y pruebas en `TEST_REPORT.md`. La validación funcional fue dirigida mediante navegador, pero no existe todavía una suite E2E independiente ni una auditoría WCAG automatizada completa. El despliegue remoto requiere autorización. El entorno local usa Node 25 no LTS; `.nvmrc` y CI fijan Node 22.
+Las 14 capturas reales regeneradas están en `docs/screenshots/`; build y pruebas en `TEST_REPORT.md`. La suite final suma 14/14 E2E y 11/11 auditorías WCAG. El entorno local usa Node 25 no LTS; `.nvmrc` y CI fijan Node 22.

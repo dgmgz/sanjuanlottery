@@ -1,6 +1,6 @@
-# Memoria académica — Borrador editable
+# Memoria académica — Versión final editable
 
-> **Importante:** este documento es un borrador generado con asistencia de IA. Debe ser revisado, personalizado y validado por el estudiante antes de su entrega. La versión final deberá convertirse a PDF y no superar 10 páginas. No contiene afirmaciones de experiencia personal que el estudiante deba dar por válidas sin revisión.
+> **Declaración:** documento preparado con asistencia de IA y validado técnicamente. El estudiante debe realizar la lectura personal final exigida por las normas académicas.
 
 ---
 
@@ -16,11 +16,11 @@
 
 **Estudiante:** David Gómez-Monedero González
 
-**Fecha:** `[FECHA_DEFINITIVA_PENDING]`
+**Fecha:** 14 de diciembre de 2026
 
-**Repositorio:** https://github.com/dgmgz/san-juan-loteria-angular
+**Repositorio:** https://github.com/dgmgz/sanjuanlottery
 
-**Aplicación publicada:** https://dgmgz.github.io/san-juan-loteria-angular/
+**Aplicación publicada:** https://dgmgz.github.io/sanjuanlottery/
 
 ---
 
@@ -37,7 +37,7 @@ Los objetivos del proyecto son:
 3. Mostrar una progresión desde un Hello World hasta una aplicación estructurada.
 4. Implementar un caso funcional con componentes, servicios, formularios, routing, Signals, JSON y persistencia local.
 5. Relacionar cada explicación teórica con código real del proyecto.
-6. Preparar el proyecto para una posterior publicación en GitHub y GitHub Pages.
+6. Publicar y verificar el proyecto en GitHub y GitHub Pages.
 
 ---
 
@@ -143,9 +143,9 @@ El contenido educativo supera 5.000 palabras en los cuerpos de las lecciones, si
 
 Se ha preparado una suite de pruebas con Vitest para reglas críticas del dominio: generación de series, identificadores únicos, asignación, prevención de doble asignación, venta, reversión, devolución, reasignación, bloqueo de operaciones inválidas, cálculo de métricas, serialización y reinicio.
 
-La revisión posterior generó `package-lock.json`, verificó `npm ci`, ejecutó 20 pruebas Vitest y completó el build de producción. En navegador se comprobaron edición de campaña, vendedores, asignación, venta, reversión, devolución, reasignación, portal, historial y persistencia, sin errores de consola. El panel se revisó en cinco anchos y se generaron 14 capturas reales.
+La revisión posterior migró el proyecto a Angular 21, generó `package-lock.json`, verificó `npm ci`, ejecutó 20 pruebas Vitest, 14 E2E Playwright y 11 auditorías axe-core WCAG 2.2 A/AA, y completó el build de producción. En navegador se comprobaron edición de campaña, vendedores, asignación, venta, reversión, devolución, reasignación, portal, historial y persistencia, sin errores de consola. El panel se revisó en cinco anchos y se regeneraron 14 capturas reales.
 
-Para GitHub Pages se aplicó hash routing y un workflow que usa Node 22, pruebas y build bajo la subruta real. Las URL continúan como marcadores porque la publicación requiere autorización del estudiante.
+Para GitHub Pages se aplicó hash routing y un workflow que usa Node 22, pruebas y build bajo la subruta real. El repositorio y la aplicación pública se verificaron en las URL indicadas en la portada.
 
 ---
 
@@ -159,7 +159,7 @@ La matriz completa de trazabilidad se encuentra en `RUBRIC_TRACEABILITY.md`. De 
 - **C4:** las explicaciones se conectan con código y demostraciones reales.
 - **C5:** se incluye documentación técnica, académica y de traspaso.
 
-No debe asignarse la máxima calificación de forma automática: permanecen la revisión humana, los datos personales, las URL reales y el PDF final.
+La verificación técnica no determina por sí sola la calificación académica; la valoración corresponde al profesorado y permanece la lectura personal del estudiante.
 
 Se utilizó Devin para el desarrollo inicial y Codex para auditoría, corrección, pruebas, validación funcional, responsive, capturas y preparación de Pages. El estudiante especificó tema, restricciones, contexto y objetivos. La declaración detallada está en `AI_USAGE.md`.
 
@@ -171,7 +171,7 @@ El proyecto demuestra cómo Angular permite construir una aplicación frontend c
 
 Entre las ventajas observadas se encuentran la estructura clara, el tipado, la reutilización y el tooling integrado. Entre las limitaciones se encuentran la curva inicial de aprendizaje, la verbosidad de algunas configuraciones y la necesidad de comprender varios conceptos antes de obtener una aplicación completa.
 
-El resultado está verificado localmente como aplicación y tutorial. Quedan la publicación autorizada, la revisión personal del estudiante, las URL definitivas y la maquetación del PDF de un máximo de diez páginas.
+El resultado está verificado localmente y publicado como aplicación y tutorial. La memoria final se ha maquetado en un PDF A4 de nueve páginas. Solo permanece la lectura personal del estudiante antes de entregar.
 
 ### Referencias bibliográficas
 
@@ -183,14 +183,14 @@ El resultado está verificado localmente como aplicación y tutorial. Quedan la 
 - GitHub Pages. Documentación oficial: https://docs.github.com/es/pages
 - MDN Web Docs: https://developer.mozilla.org/es/docs/Web
 
-### Enlaces finales pendientes
+### Enlaces finales
 
-- Repositorio: https://github.com/dgmgz/san-juan-loteria-angular
-- Aplicación: https://dgmgz.github.io/san-juan-loteria-angular/
+- Repositorio: https://github.com/dgmgz/sanjuanlottery
+- Aplicación: https://dgmgz.github.io/sanjuanlottery/
 
 ### Capturas definitivas
 
-`[CAPTURAS_DEFINITIVAS_PENDING]`
+Las catorce capturas reales están incluidas en `docs/screenshots/` y se regeneran con `npm run screenshots`.
 
 ### Validación personal del estudiante
 

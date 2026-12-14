@@ -1329,7 +1329,7 @@
         "code": {
           "title": "Build y posible base href",
           "language": "bash",
-          "content": "npm run build\n# Build usado para GitHub Pages:\nng build --base-href /san-juan-loteria-angular/"
+          "content": "npm run build\n# Build usado para GitHub Pages:\nng build --base-href /sanjuanlottery/"
         }
       },
       {

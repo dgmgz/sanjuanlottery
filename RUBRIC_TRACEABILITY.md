@@ -21,4 +21,4 @@ No se garantiza una calificación. La tabla registra evidencias verificadas el 1
 
 ## Riesgos restantes
 
-Node local no LTS; auditoría WCAG automatizada y E2E independientes pendientes; vulnerabilidades heredadas de Angular 19 requieren migración mayor; publicación y memoria definitiva dependen de autorización y datos del estudiante.
+Node local no LTS, compensado por CI con Node 22. La migración a Angular 21, 14 E2E, 11 auditorías WCAG, publicación y memoria definitiva están completadas. Solo permanece la validación personal de comprensión del estudiante.

@@ -25,6 +25,21 @@ h3 { font-size: 1.1rem; }
 a { color: var(--sj-green-2); }
 a:hover { color: var(--sj-burgundy); }
 
+.skip-link {
+  position: fixed;
+  top: .5rem;
+  left: .5rem;
+  z-index: 1100;
+  transform: translateY(-160%);
+  background: white;
+  color: var(--sj-green);
+  border: 2px solid var(--sj-gold);
+  border-radius: .35rem;
+  padding: .6rem .85rem;
+  font-weight: 700;
+}
+.skip-link:focus { transform: translateY(0); }
+
 .topbar {
   background: var(--sj-green);
   color: white;
@@ -79,6 +94,8 @@ a:hover { color: var(--sj-burgundy); }
 .text-muted-sj { color: #5d6c65; }
 .btn-sj-primary { --bs-btn-bg: var(--sj-green); --bs-btn-border-color: var(--sj-green); --bs-btn-hover-bg: var(--sj-green-2); --bs-btn-hover-border-color: var(--sj-green-2); --bs-btn-color: white; --bs-btn-hover-color: white; }
 .btn-sj-outline { --bs-btn-color: var(--sj-green); --bs-btn-border-color: var(--sj-green); --bs-btn-hover-bg: var(--sj-green); --bs-btn-hover-border-color: var(--sj-green); --bs-btn-hover-color: white; }
+.btn-outline-danger { --bs-btn-color: #a71d2a; --bs-btn-border-color: #a71d2a; --bs-btn-hover-bg: #a71d2a; --bs-btn-hover-border-color: #a71d2a; }
+.btn-outline-secondary { --bs-btn-color: #4f565c; --bs-btn-border-color: #596168; --bs-btn-hover-bg: #4f565c; --bs-btn-hover-border-color: #4f565c; }
 .badge-sj { background: var(--sj-green-soft); color: var(--sj-green); border: 1px solid #bfd2c8; }
 .table { --bs-table-striped-bg: #f2f6f3; }
 .table thead th { color: var(--sj-green); font-weight: 700; border-bottom-width: 2px; }
@@ -100,6 +117,16 @@ a:hover { color: var(--sj-burgundy); }
 .demo-panel { border: 1px solid #d6c997; background: #fffbea; border-radius: .75rem; padding: 1rem; }
 .responsive-demo-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
 .breadcrumb { --bs-breadcrumb-divider-color: #6c7b73; }
+.table caption { color: #4f5f57; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
 
 .form-control:focus, .form-select:focus, .btn:focus-visible, a:focus-visible, button:focus-visible {
   outline: 3px solid rgba(180,154,101,.5) !important;

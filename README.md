@@ -10,11 +10,13 @@ Proyecto académico para la asignatura **Desarrollo de Aplicaciones en Red** del
 
 ## Estado verificado
 
-El proyecto dispone de lockfile reproducible y ha sido instalado, compilado y probado localmente. El 10 de diciembre de 2026 se verificaron `npm ci`, el build de producción, 20 pruebas del motor, los flujos principales de gestión, once demostraciones, persistencia, consola y cinco anchos responsive.
+El proyecto dispone de lockfile reproducible y ha sido instalado, compilado y probado. El 14 de diciembre de 2026 se verificaron `npm ci`, el build de producción, 20 pruebas del motor, 14 E2E, 11 auditorías WCAG 2.2 A/AA, los flujos de gestión, once demostraciones, persistencia, consola y cinco anchos responsive.
 
 ```bash
 npm ci
 npm test
+npm run test:e2e
+npm run test:a11y
 npm run build
 ```
 
@@ -22,8 +24,8 @@ El workflow publicado repite la compilación con Node 22 LTS, indicado en `.nvmr
 
 ## Tecnologías
 
-- Angular Core `19.2.25` y CLI `19.2.27`.
-- TypeScript `5.7.3`.
+- Angular Core `21.2.27` y CLI `21.2.33`.
+- TypeScript `5.9.3`.
 - Node.js recomendado: `22` LTS; validación local con `25.9.0` y aviso de no LTS.
 - npm `11.12.1`.
 - Bootstrap `5.3.9` y Bootstrap Icons `1.13.2`.
@@ -84,6 +86,13 @@ npm test
 
 El script ejecuta Vitest sobre `tests/lottery-engine.spec.ts`. Las 20 pruebas de reglas críticas del dominio se ejecutaron correctamente. El detalle se documenta en `TEST_REPORT.md` y `PROJECT_STATUS.json`.
 
+Las pruebas de interfaz y accesibilidad se ejecutan con:
+
+```bash
+npm run test:e2e
+npm run test:a11y
+```
+
 ## Estructura principal
 
 ```text
@@ -111,6 +120,7 @@ src/
     data/              # JSON ficticios y contenido de lecciones
     branding/          # Logotipo provisional SVG
 tests/                 # Pruebas Vitest del motor de negocio
+  e2e/                 # E2E, WCAG y capturas con Playwright
 docs/                  # Documentación académica y técnica
 ```
 
@@ -149,8 +159,8 @@ El archivo `src/assets/branding/logo-provisional.svg` es una identidad tipográf
 
 Repositorio y aplicación:
 
-- <https://github.com/dgmgz/san-juan-loteria-angular>
-- <https://dgmgz.github.io/san-juan-loteria-angular/>
+- <https://github.com/dgmgz/sanjuanlottery>
+- <https://dgmgz.github.io/sanjuanlottery/>
 
 La rama `main` se despliega automáticamente con GitHub Actions. Consulta `DEPLOYMENT.md` para reproducir o mantener la publicación.
 
@@ -165,6 +175,7 @@ La rama `main` se despliega automáticamente con GitHub Actions. Consulta `DEPLO
 - `KNOWN_ISSUES.md`
 - `CHANGELOG.md`
 - `HANDOVER.md`
+- `FINAL_HANDOVER.md`
 - `PROJECT_STATUS.json`
 - `docs/academic/memoria-academica.md`
 - `docs/academic/memoria-academica.docx`

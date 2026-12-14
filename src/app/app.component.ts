@@ -7,6 +7,7 @@ import { LotteryStoreService } from './core/services/lottery-store.service';
   standalone: true,
   imports: [RouterOutlet, RouterLink, RouterLinkActive],
   template: `
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
     <header class="topbar">
       <div class="container-fluid d-flex align-items-center gap-3">
         <a routerLink="/" class="brand" aria-label="Ir al inicio de San Juan">
@@ -16,15 +17,15 @@ import { LotteryStoreService } from './core/services/lottery-store.service';
           <i class="bi bi-list" aria-hidden="true"></i> Menú
         </button>
         <nav id="main-navigation" class="main-nav" [class.open]="menuOpen" aria-label="Navegación principal">
-          <a routerLink="/dashboard" routerLinkActive="active" (click)="menuOpen=false">Panel</a>
-          <a routerLink="/campana" routerLinkActive="active" (click)="menuOpen=false">Campaña</a>
-          <a routerLink="/vendedores" routerLinkActive="active" (click)="menuOpen=false">Vendedores</a>
-          <a routerLink="/series" routerLinkActive="active" (click)="menuOpen=false">Series</a>
-          <a routerLink="/ventas" routerLinkActive="active" (click)="menuOpen=false">Ventas</a>
-          <a routerLink="/devoluciones" routerLinkActive="active" (click)="menuOpen=false">Devoluciones</a>
-          <a routerLink="/portal-vendedor" routerLinkActive="active" (click)="menuOpen=false">Portal</a>
-          <a routerLink="/operaciones" routerLinkActive="active" (click)="menuOpen=false">Historial</a>
-          <a routerLink="/tutorial" routerLinkActive="active" class="tutorial-link" (click)="menuOpen=false">Tutorial Angular</a>
+          <a routerLink="/dashboard" routerLinkActive="active" #dashboardLink="routerLinkActive" [attr.aria-current]="dashboardLink.isActive ? 'page' : null" (click)="menuOpen=false">Panel</a>
+          <a routerLink="/campana" routerLinkActive="active" #campaignLink="routerLinkActive" [attr.aria-current]="campaignLink.isActive ? 'page' : null" (click)="menuOpen=false">Campaña</a>
+          <a routerLink="/vendedores" routerLinkActive="active" #sellersLink="routerLinkActive" [attr.aria-current]="sellersLink.isActive ? 'page' : null" (click)="menuOpen=false">Vendedores</a>
+          <a routerLink="/series" routerLinkActive="active" #seriesLink="routerLinkActive" [attr.aria-current]="seriesLink.isActive ? 'page' : null" (click)="menuOpen=false">Series</a>
+          <a routerLink="/ventas" routerLinkActive="active" #salesLink="routerLinkActive" [attr.aria-current]="salesLink.isActive ? 'page' : null" (click)="menuOpen=false">Ventas</a>
+          <a routerLink="/devoluciones" routerLinkActive="active" #returnsLink="routerLinkActive" [attr.aria-current]="returnsLink.isActive ? 'page' : null" (click)="menuOpen=false">Devoluciones</a>
+          <a routerLink="/portal-vendedor" routerLinkActive="active" #portalLink="routerLinkActive" [attr.aria-current]="portalLink.isActive ? 'page' : null" (click)="menuOpen=false">Portal</a>
+          <a routerLink="/operaciones" routerLinkActive="active" #operationsLink="routerLinkActive" [attr.aria-current]="operationsLink.isActive ? 'page' : null" (click)="menuOpen=false">Historial</a>
+          <a routerLink="/tutorial" routerLinkActive="active" #tutorialLink="routerLinkActive" [attr.aria-current]="tutorialLink.isActive ? 'page' : null" class="tutorial-link" (click)="menuOpen=false">Tutorial Angular</a>
         </nav>
       </div>
     </header>
@@ -42,7 +43,7 @@ import { LotteryStoreService } from './core/services/lottery-store.service';
       </div>
     }
 
-    <main class="app-main" tabindex="-1">
+    <main id="main-content" class="app-main" tabindex="-1">
       <router-outlet />
     </main>
 

@@ -43,19 +43,9 @@ Las siguientes decisiones proceden del encargo y no fueron elegidas autónomamen
 - Comprobación sintáctica estática de todos los `.ts` mediante TypeScript `transpileModule` disponible en el entorno; no se detectaron errores de sintaxis.
 - Smoke test independiente del motor de negocio transpilado, superado para generación, asignación, ventas, reversión, devolución, reasignación, importes y serialización.
 
-## Verificaciones no ejecutadas
+## Verificaciones finales ejecutadas
 
-No se afirma que se hayan realizado:
-
-- Instalación de dependencias.
-- Generación de `package-lock.json`.
-- Compilación Angular.
-- Ejecución de tests.
-- Pruebas end-to-end.
-- Capturas reales.
-- Revisión responsive en navegador.
-- Publicación en GitHub Pages.
-- Revisión posterior mediante ChatGPT u otras herramientas.
+Codex continuó la revisión con autorización expresa: instaló dependencias, migró Angular 19 a 21, generó y validó el lockfile, compiló, ejecutó 20 pruebas Vitest, 14 E2E Playwright y 11 auditorías axe-core, revisó responsive, regeneró 14 capturas reales, comprobó secretos y preparó la publicación en el repositorio definitivo.
 
 ## Validaciones pendientes del estudiante
 
@@ -63,17 +53,14 @@ El estudiante debe revisar antes de la entrega:
 
 - Exactitud técnica del tutorial.
 - Correspondencia entre explicaciones y código real.
-- Ejecución local de instalación, pruebas y build.
-- Corrección de errores encontrados.
 - Redacción personal de conclusiones.
 - Lectura personal final de la memoria y confirmación de comprensión.
-- Capturas definitivas.
 - Cumplimiento de normas académicas de UNIR.
 - Autorización y sustitución del logotipo provisional.
 
 ## Revisión posterior prevista
 
-Codex revisó el proyecto el 10 de diciembre de 2026: creó el punto de restauración Git, instaló dependencias, generó el lockfile, corrigió templates y reglas, actualizó Vitest, amplió demos y pruebas, y verificó `npm ci`, build, 20 pruebas, todos los flujos principales, persistencia, historial, once demos, cinco anchos responsive y 14 capturas reales. También preparó hash routing y el workflow de Pages. Siguen pendientes la auditoría WCAG automatizada, E2E independiente, publicación autorizada y memoria definitiva.
+Codex revisó el proyecto entre el 10 y el 14 de diciembre de 2026. Además de las verificaciones iniciales, completó la auditoría WCAG automatizada, la suite E2E, la migración a Angular 21, las capturas reproducibles, la memoria definitiva y la preparación del repositorio autorizado.
 
 ## Compromiso de honestidad académica
 

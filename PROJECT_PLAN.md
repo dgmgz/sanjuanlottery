@@ -9,12 +9,14 @@
 | P0-05 | P0 | Suite crítica totalmente verde | Completado | 20/20 Vitest | — |
 | P0-06 | P0 | Ejecutar app y validar rutas/flujos/persistencia/consola | Completado | `QA_REPORT.md` | — |
 | P0-07 | P0 | Auditar 20 capítulos y demos con evidencias reales | Completado | 20 capítulos y 11 demos verificadas | Revisión humana final de estilo |
-| P1-01 | P1 | Resolver o documentar vulnerabilidades sin cambios indiscriminados | Completado | Vitest 4.1.12; 49 riesgos heredados documentados | Migración Angular mayor aplazada |
+| P1-01 | P1 | Resolver o documentar vulnerabilidades sin cambios indiscriminados | Completado | Migración oficial Angular 19 → 20 → 21; auditoría documentada | — |
 | P1-02 | P1 | Validar 1440/1280/1024/768/390 y corregir UI | Completado | `QA_REPORT.md`; capturas | — |
-| P1-03 | P1 | Auditar teclado, foco, semántica y contraste | Pendiente | informe accesibilidad | P0-06 |
-| P1-04 | P1 | Añadir E2E de rutas y flujos esenciales | Pendiente | pruebas automatizadas | P0-06 |
+| P1-03 | P1 | Auditar teclado, foco, semántica y contraste | Completado | 11/11 axe WCAG 2.2 A/AA; skip link, captions y contrastes | — |
+| P1-04 | P1 | Añadir E2E de rutas y flujos esenciales | Completado | 14/14 Playwright | — |
 | P1-05 | P1 | Preparar hash routing/workflow de GitHub Pages | Completado | `app.config.ts`, workflow y sitio publicado | — |
 | P1-06 | P1 | Generar capturas reales y actualizar documentación | Completado | 14 PNG en `docs/screenshots/` | — |
 | P1-07 | P1 | Revisar memoria editable y trazabilidad final | Completado | Markdown, DOCX y PDF | — |
 | PUB-01 | P1 | Crear remoto y desplegar | Completado | Repositorio público y GitHub Pages verificado | — |
 | MEM-01 | P1 | PDF definitivo ≤10 páginas | Completado | PDF A4 de 9 páginas inspeccionado | — |
+| MIG-01 | P1 | Migrar toolchain a Angular 21 | Completado | Core 21.2.27, CLI 21.2.33, build verde | — |
+| DOC-01 | P1 | Crear traspaso final y actualizar documentación | Completado | `FINAL_HANDOVER.md` y documentación de raíz | — |

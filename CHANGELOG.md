@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.0.0 — Repositorio definitivo y cierre de calidad
+
+- Migrado Angular de 19 a 21 mediante las migraciones oficiales 19 → 20 → 21.
+- Añadidas 14 pruebas E2E con Playwright y 11 auditorías axe-core WCAG 2.2 A/AA.
+- Incorporados skip link, `aria-current`, captions de tablas, reducción de movimiento y contrastes corregidos.
+- Regeneradas 14 capturas reales mediante un comando reproducible.
+- Actualizadas todas las URLs al repositorio definitivo `dgmgz/sanjuanlottery`.
+- Añadido `FINAL_HANDOVER.md` y revisada la documentación de entrega.
+
 ## 1.2.0 — Entrega y publicación
 
 - Publicado el repositorio bajo la cuenta `dgmgz` con autoría de David Gómez-Monedero González.

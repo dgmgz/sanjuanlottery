@@ -1,5 +1,7 @@
 # HANDOVER — Traspaso del proyecto SAN JUAN
 
+> **Documento histórico sustituido.** El estado definitivo y vigente está en `FINAL_HANDOVER.md`. El proyecto ya fue instalado, migrado a Angular 21, probado, documentado y preparado para su publicación en `dgmgz/sanjuanlottery`; las secciones pendientes que siguen debajo describen el paquete inicial, no el estado actual.
+
 ## 1. Resumen ejecutivo
 
 SAN JUAN es una aplicación Angular académica que combina:
@@ -213,13 +215,13 @@ No afirmar que funcionan hasta ejecutarlos.
 ## 8. Pendientes de publicación
 
 1. Crear repositorio fuera de este entorno.
-2. Resolver `GITHUB_REPOSITORY_URL_PENDING`.
+2. Repositorio resuelto: `https://github.com/dgmgz/sanjuanlottery`.
 3. Instalar dependencias y commitear `package-lock.json`.
 4. Ejecutar pruebas y build.
 5. Decidir hash routing o `404.html`.
 6. Compilar con `--base-href /NOMBRE-DEL-REPOSITORIO/`.
 7. Publicar en GitHub Pages.
-8. Resolver `GITHUB_PAGES_URL_PENDING`.
+8. Pages resuelto: `https://dgmgz.github.io/sanjuanlottery/`.
 9. Actualizar memoria y README.
 
 Nombre de repositorio sugerido, no confirmado:

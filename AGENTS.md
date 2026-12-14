@@ -24,12 +24,14 @@ Proyecto individual de UNIR para «Desarrollo de Aplicaciones en Red». Integra 
 
 ## Entorno y comandos
 
-Angular 19.2 y TypeScript 5.7. Usar una versión LTS compatible de Node (preferentemente Node 22). El equipo auditado solo tiene Node 25.9.0; aunque compila, el CLI lo marca como no LTS.
+Angular 21.2 y TypeScript 5.9 tras migración oficial incremental desde Angular 19. Usar Node 22 LTS, fijado en `.nvmrc` y en CI. El equipo local tiene Node 25.9.0; aunque compila, el CLI lo marca como no LTS.
 
 ```bash
 npm ci
 npm start
 npm test
+npm run test:e2e
+npm run test:a11y
 npm run build
 ```
 

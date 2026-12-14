@@ -45,6 +45,7 @@ import { LotteryStoreService } from '../../core/services/lottery-store.service';
         <section class="section-card">
           <div class="table-responsive">
             <table class="table table-striped align-middle">
+              <caption class="visually-hidden">Historial de operaciones filtrado</caption>
               <thead><tr><th>Fecha</th><th>Tipo</th><th>Vendedor</th><th>Décimo o serie</th><th>Descripción</th></tr></thead>
               <tbody>
                 @for (operation of filteredOperations(); track operation.id) {

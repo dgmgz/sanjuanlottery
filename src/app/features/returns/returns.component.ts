@@ -32,6 +32,7 @@ import { StatusBadgeComponent } from '../../shared/components/status-badge.compo
           </div>
           <div class="table-responsive">
             <table class="table align-middle">
+              <caption class="visually-hidden">Décimos devueltos pendientes de reasignación</caption>
               <thead><tr><th>Décimo</th><th>Estado</th><th>Procedencia</th><th>Devuelto</th><th></th></tr></thead>
               <tbody>
                 @for (ticket of returnedTickets(); track ticket.id) {
@@ -55,6 +56,7 @@ import { StatusBadgeComponent } from '../../shared/components/status-badge.compo
           <p>También puedes reasignar un décimo disponible sin pasar por una devolución. Los vendidos no aparecen porque la regla de negocio exige revertir primero la venta.</p>
           <div class="table-responsive">
             <table class="table table-striped align-middle">
+              <caption class="visually-hidden">Décimos disponibles que pueden reasignarse</caption>
               <thead><tr><th>Décimo</th><th>Vendedor actual</th><th>Estado</th><th></th></tr></thead>
               <tbody>
                 @for (ticket of availableTickets(); track ticket.id) {

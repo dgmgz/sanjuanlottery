@@ -46,6 +46,7 @@ import { LotteryStoreService } from '../../core/services/lottery-store.service';
 
             <div class="table-responsive">
               <table class="table table-striped align-middle">
+                <caption class="visually-hidden">Resumen y estado de vendedores ficticios</caption>
                 <thead><tr><th>Vendedor</th><th>Tipo</th><th>Estado</th><th class="text-end">Asign.</th><th class="text-end">Vend.</th><th class="text-end">Disp.</th><th class="text-end">Dev. hist.</th><th class="text-end">%</th><th></th></tr></thead>
                 <tbody>
                   @for (seller of filteredSellers(); track seller.id) {

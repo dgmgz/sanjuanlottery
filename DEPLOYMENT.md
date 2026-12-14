@@ -1,15 +1,15 @@
 # Preparación para despliegue en GitHub Pages
 
-## Estado actual
+## Estado final
 
-El proyecto **no ha sido publicado** y no existe remoto. Está preparado con hash routing y `.github/workflows/pages.yml`; el build bajo `/san-juan-loteria-angular/` se verificó localmente.
+El repositorio definitivo está autorizado y preparado para publicación mediante hash routing y `.github/workflows/pages.yml`; el build bajo `/sanjuanlottery/` se verificó localmente.
 
 URLs autorizadas:
 
-- <https://github.com/dgmgz/san-juan-loteria-angular>
-- <https://dgmgz.github.io/san-juan-loteria-angular/>
+- <https://github.com/dgmgz/sanjuanlottery>
+- <https://dgmgz.github.io/sanjuanlottery/>
 
-## Prerrequisitos antes de publicar
+## Comprobaciones realizadas antes de publicar
 
 1. Disponer de un entorno con acceso autorizado a npm.
 2. Instalar dependencias y generar lockfile:
@@ -35,28 +35,28 @@ URLs autorizadas:
 6. Sustituir el logotipo provisional si se dispone del recurso autorizado.
 7. Completar datos personales y URLs en la memoria.
 
-## Creación posterior del repositorio
+## Repositorio definitivo
 
-El siguiente asistente o el estudiante deberá crear el repositorio manualmente o mediante una herramienta autorizada. Nombre sugerido:
+El repositorio autorizado y definitivo es:
 
 ```text
-san-juan-loteria-angular
+dgmgz/sanjuanlottery
 ```
 
-No se debe asumir que este nombre esté disponible ni hardcodear un usuario concreto hasta decidir la cuenta de publicación.
+Las URLs del proyecto ya se han actualizado a este destino.
 
 ## Consideración de rutas en GitHub Pages
 
 GitHub Pages sirve proyectos de usuario u organización habitualmente bajo una subruta:
 
 ```text
-https://dgmgz.github.io/san-juan-loteria-angular/
+https://dgmgz.github.io/sanjuanlottery/
 ```
 
 La aplicación Angular debe generarse con un base href acorde. Ejemplo posterior:
 
 ```bash
-ng build --configuration production --base-href /san-juan-loteria-angular/
+ng build --configuration production --base-href /sanjuanlottery/
 ```
 
 Angular Router usa `withHashLocation()`. GitHub Pages puede recargar cualquier pantalla porque la ruta queda después de `#` y el servidor solo recibe la URL raíz.
@@ -72,7 +72,7 @@ git init
 git add .
 git commit -m "Proyecto académico San Juan Angular"
 git branch -M main
-git remote add origin https://github.com/dgmgz/san-juan-loteria-angular.git
+git remote add origin https://github.com/dgmgz/sanjuanlottery.git
 git push -u origin main
 ```
 

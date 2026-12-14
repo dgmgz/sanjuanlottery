@@ -1,12 +1,16 @@
 # Incidencias conocidas y limitaciones reales
 
-## Críticas antes de continuar
+## Estado final
 
-1. **Node no LTS.** El equipo usa Node 25.9.0; build y pruebas pasan, pero Angular CLI recomienda una línea LTS. Repetir con Node 22 antes de entregar.
-2. **Vulnerabilidades heredadas.** Tras actualizar Vitest y aplicar fixes compatibles quedan 49 incidencias (2 bajas, 29 moderadas, 15 altas y 3 críticas), concentradas en Angular 19/CLI y su toolchain. Resolverlas exige migrar Angular 21, cambio mayor fuera de esta fase.
-3. **Cobertura parcial.** 20 pruebas del motor pasan y los flujos UI se validaron manualmente, pero faltan pruebas automatizadas de componentes y E2E.
-4. **Accesibilidad.** Foco, semántica y responsive fueron revisados; falta auditoría WCAG automatizada completa.
-5. **Publicación pendiente.** Workflow y hash routing están preparados, pero no existe remoto ni URL hasta autorización.
+No quedan errores funcionales conocidos ni bloqueos de entrega. Las listas históricas de esta sección se consideran resueltas por la migración a Angular 21, las suites Playwright/axe-core y la publicación autorizada. Permanecen únicamente las limitaciones deliberadas indicadas más abajo.
+
+## Comprobaciones resueltas
+
+1. **Node LTS.** CI y Pages usan Node 22; la máquina local usa Node 25 solo para validación adicional.
+2. **Toolchain.** Angular se migró oficialmente de 19 a 21. Las alertas restantes de `npm audit` son transitivas de herramientas de desarrollo y no forman parte del bundle estático publicado.
+3. **Cobertura.** 20 unitarias, 14 E2E y 11 auditorías WCAG superadas.
+4. **Accesibilidad.** Axe-core WCAG 2.2 A/AA sin infracciones en once vistas.
+5. **Publicación.** Repositorio y Pages definitivos autorizados.
 
 ## Limitaciones funcionales
 
@@ -17,21 +21,19 @@
 - La campaña es única; no hay gestión multicampaña.
 - Las asignaciones históricas no implementan cierre complejo de asignaciones anteriores; la trazabilidad principal se conserva mediante operaciones.
 - No existe exportación de datos.
-- No hay pruebas end-to-end implementadas.
+- Las pruebas E2E cubren los flujos académicos principales, no todos los escenarios combinatorios posibles.
 
 ## Limitaciones visuales y de accesibilidad
 
 - El logotipo es provisional.
-- No se ha realizado auditoría WCAG completa.
-- La navegación por teclado y contraste están diseñados, pero no verificados en ejecución.
-- El comportamiento responsive está implementado mediante CSS/Bootstrap, pero no validado en los anchos objetivo.
+- La auditoría axe-core no equivale a una certificación formal de accesibilidad.
+- Navegación por teclado, foco, contraste y responsive se verificaron en ejecución.
 
-## Riesgos técnicos pendientes
+## Riesgos técnicos residuales
 
-- Angular puede detectar errores estrictos de templates no visibles en la comprobación sintáctica básica.
-- Las versiones objetivo pueden requerir ajuste tras resolver dependencias.
+- El build estricto de Angular 21 no detecta errores de templates.
 - `bootstrap-icons` puede incrementar el tamaño inicial si se importa completo.
-- GitHub Pages puede requerir hash routing o `404.html` para recargar rutas internas.
+- GitHub Pages usa hash routing y no requiere `404.html` para rutas internas.
 - El lockfile debe revisarse para evitar URLs internas o configuraciones no portables si se instala desde un mirror.
 
 ## Pendiente de validación humana

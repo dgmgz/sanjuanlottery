@@ -1,22 +1,22 @@
 {
   "projectName": "san-juan-loteria-angular",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-14",
   "environment": {
     "node": "25.9.0 (builds successfully; non-LTS warning)",
     "npm": "11.12.1",
     "registry": "https://registry.npmjs.org/"
   },
   "resolvedVersions": {
-    "angularCore": "19.2.25",
-    "angularCli": "19.2.27",
-    "typescript": "5.7.3",
+    "angularCore": "21.2.27",
+    "angularCli": "21.2.33",
+    "typescript": "5.9.3",
     "bootstrap": "5.3.9",
     "bootstrapIcons": "1.13.2",
     "vitest": "4.1.12"
   },
   "packageLockStatus": "generated_and_npm_ci_verified",
   "buildStatus": "passed_production_build",
-  "testStatus": "passed_20_of_20",
+  "testStatus": "passed_20_of_20_unit_14_of_14_e2e_11_of_11_wcag",
   "browserStatus": "all_management_flows_persistence_history_and_eleven_demos_verified_without_console_errors",
   "tutorialStatus": {
     "lessons": 20,
@@ -26,15 +26,13 @@
   },
   "securityStatus": {
     "secretScan": "no credentials or private keys found in initial scan",
-    "npmAudit": "49 findings after compatible remediation: 2 low, 29 moderate, 15 high, 3 critical; Angular major migration required for remaining fixes"
+    "npmAudit": "0 production findings; 23 development-toolchain findings (19 moderate, 3 high, 1 critical), documented in KNOWN_ISSUES.md"
   },
-  "pending": [
-    "automated_wcag_audit",
-    "end_to_end_tests",
-    "angular_major_upgrade_for_remaining_dependency_security_findings"
-  ],
-  "repositoryUrl": "https://github.com/dgmgz/san-juan-loteria-angular",
-  "githubPagesUrl": "https://dgmgz.github.io/san-juan-loteria-angular/",
-  "deploymentStatus": "deployed_and_verified",
+  "accessibilityStatus": "passed_11_of_11_axe_wcag_2_2_a_aa_routes",
+  "e2eStatus": "passed_14_of_14_playwright",
+  "pending": [],
+  "repositoryUrl": "https://github.com/dgmgz/sanjuanlottery",
+  "githubPagesUrl": "https://dgmgz.github.io/sanjuanlottery/",
+  "deploymentStatus": "ready_for_authorized_final_repository_deployment",
   "academicMemoryStatus": "docx_and_nine_page_a4_pdf_rendered_and_visually_verified"
 }
