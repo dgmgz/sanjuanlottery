@@ -17,11 +17,11 @@ test('genera capturas reales de las rutas principales', async ({ page }) => {
   const directory = join(process.cwd(), 'docs', 'screenshots');
   await mkdir(directory, { recursive: true });
   for (const [route, file] of captures) {
-    await page.goto(`/#/${route}`);
+    await page.goto(`./#/${route}`);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await page.screenshot({ path: join(directory, file), fullPage: true });
   }
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('/#/dashboard');
+  await page.goto('./#/dashboard');
   await page.screenshot({ path: join(directory, 'mobile-dashboard.png'), fullPage: true });
 });

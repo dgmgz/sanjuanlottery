@@ -11,6 +11,7 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test tests/e2e/app.spec.ts",
     "test:a11y": "playwright test tests/e2e/accessibility.spec.ts",
+    "test:public": "PLAYWRIGHT_BASE_URL=https://dgmgz.github.io/sanjuanlottery/ playwright test tests/e2e/app.spec.ts tests/e2e/accessibility.spec.ts",
     "screenshots": "CAPTURE_SCREENSHOTS=1 playwright test tests/e2e/screenshots.spec.ts"
   },
   "dependencies": {

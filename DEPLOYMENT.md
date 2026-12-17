@@ -9,6 +9,12 @@ URLs autorizadas:
 - <https://github.com/dgmgz/sanjuanlottery>
 - <https://dgmgz.github.io/sanjuanlottery/>
 
+Verificación automatizada del sitio ya publicado:
+
+```bash
+npm run test:public
+```
+
 ## Comprobaciones realizadas antes de publicar
 
 1. Disponer de un entorno con acceso autorizado a npm.
