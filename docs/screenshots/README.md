@@ -1,6 +1,6 @@
 # Capturas reales
 
-Capturas regeneradas el 14 de diciembre de 2026 con Playwright y Chromium sobre la aplicación local:
+Capturas regeneradas el 18 de diciembre de 2026 con Playwright y Chromium sobre la aplicación local:
 
 - `inicio.png`, `dashboard.png`, `campana.png`, `vendedores.png`.
 - `series.png`, `ventas.png`, `devoluciones.png`, `portal.png`, `historial.png`.

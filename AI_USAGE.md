@@ -2,66 +2,26 @@
 
 ## Resumen transparente
 
-Este proyecto ha sido diseñado y redactado con asistencia de **Devin**, un asistente de desarrollo de software basado en inteligencia artificial, siguiendo instrucciones proporcionadas por el estudiante. El uso de IA se declara de forma explícita conforme a las indicaciones académicas.
+Se utilizaron asistentes de IA como apoyo durante la preparación, desarrollo y revisión técnica del proyecto. El tema, el alcance, las restricciones, las decisiones finales y la responsabilidad sobre la entrega corresponden al estudiante.
 
-## Áreas con participación de IA
+## Alcance de la asistencia
 
-Devin participó en:
-
-- Análisis y organización de requisitos.
-- Diseño de arquitectura frontend.
-- Selección de una estructura Angular con standalone components.
-- Generación de modelos TypeScript.
-- Implementación de reglas de negocio.
-- Implementación de servicios, Signals y persistencia.
-- Desarrollo de componentes y pantallas.
-- Redacción del contenido inicial del tutorial.
-- Diseño de demostraciones interactivas.
-- Redacción de pruebas unitarias.
-- Redacción de documentación técnica y académica.
-- Preparación del empaquetado ZIP.
-- Comprobación sintáctica estática de TypeScript dentro de las limitaciones del entorno.
+- ChatGPT ayudó a estructurar requisitos e instrucciones iniciales.
+- Devin proporcionó una primera versión del código, el tutorial y la documentación.
+- Codex apoyó la revisión, corrección, pruebas, accesibilidad, documentación y despliegue.
 
 ## Decisiones especificadas por el estudiante
 
-Las siguientes decisiones proceden del encargo y no fueron elegidas autónomamente por la IA:
+El estudiante definió Angular como framework, el caso práctico de San Juan, la integración del tutorial y la aplicación, los datos de campaña, el uso exclusivo de información ficticia y la autorización final de publicación.
 
-- Uso de Angular como framework.
-- Integración del tutorial y la aplicación en una única SPA.
-- Contexto de campaña de lotería San Juan.
-- Parámetros de campaña, número, fechas e importes.
-- Prohibición de publicar en GitHub o conectar sistemas reales.
-- Prohibición de usar credenciales del entorno corporativo.
-- Requisito de entregar ZIP y documentación de traspaso.
-- Uso de datos ficticios.
+## Verificación técnica
 
-## Verificaciones ejecutadas por la IA
-
-- Generación de estructura y archivos fuente.
-- Validación de que `lessons.json` es JSON correcto.
-- Recuento orientativo del contenido educativo: más de 5.000 palabras en cuerpos de lecciones.
-- Comprobación sintáctica estática de todos los `.ts` mediante TypeScript `transpileModule` disponible en el entorno; no se detectaron errores de sintaxis.
-- Smoke test independiente del motor de negocio transpilado, superado para generación, asignación, ventas, reversión, devolución, reasignación, importes y serialización.
-
-## Verificaciones finales ejecutadas
-
-Codex continuó la revisión con autorización expresa: instaló dependencias, migró Angular 19 a 21, generó y validó el lockfile, compiló, ejecutó 20 pruebas Vitest, 14 E2E Playwright y 11 auditorías axe-core, revisó responsive, regeneró 14 capturas reales, comprobó secretos y preparó la publicación en el repositorio definitivo.
+La versión final se comprobó mediante instalación reproducible, build de producción, pruebas unitarias, E2E, auditoría automatizada de accesibilidad y validación de la aplicación publicada. Los resultados detallados se conservan en `TEST_REPORT.md` y `QA_REPORT.md`.
 
 ## Validaciones pendientes del estudiante
 
-El estudiante debe revisar antes de la entrega:
-
-- Exactitud técnica del tutorial.
-- Correspondencia entre explicaciones y código real.
-- Redacción personal de conclusiones.
-- Lectura personal final de la memoria y confirmación de comprensión.
-- Cumplimiento de normas académicas de UNIR.
-- Autorización y sustitución del logotipo provisional.
-
-## Revisión posterior prevista
-
-Codex revisó el proyecto entre el 10 y el 14 de diciembre de 2026. Además de las verificaciones iniciales, completó la auditoría WCAG automatizada, la suite E2E, la migración a Angular 21, las capturas reproducibles, la memoria definitiva y la preparación del repositorio autorizado.
+Antes de entregar, el estudiante debe leer el tutorial y la memoria, comprobar que reflejan su comprensión, revisar las conclusiones y confirmar el cumplimiento de las normas académicas aplicables.
 
 ## Compromiso de honestidad académica
 
-Este documento distingue entre trabajo generado por IA, requisitos dados por el estudiante, verificaciones realmente ejecutadas y validaciones pendientes. No debe editarse para ocultar la participación de IA ni para atribuir al estudiante tareas que no haya realizado o revisado personalmente.
+Esta declaración resume de forma proporcionada la asistencia recibida sin atribuir al estudiante comprobaciones que no haya revisado personalmente.

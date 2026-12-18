@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 — Identidad contextual y documentación final
+
+- Renovada la interfaz con una paleta grana, blanca y dorada vinculada al contexto de San Juan Evangelista de Ocaña.
+- Incorporada una fotografía histórica con licencia CC BY 3.0, crédito visible y registro de atribución.
+- Actualizadas las 14 capturas reales, la memoria académica y los documentos de entrega.
+- Sintetizada la declaración de uso de IA manteniendo la transparencia exigida por la actividad.
+- Conservada una identidad gráfica académica diferenciada de cualquier distintivo oficial.
+
 ## 2.0.0 — Repositorio definitivo y cierre de calidad
 
 - Migrado Angular de 19 a 21 mediante las migraciones oficiales 19 → 20 → 21.

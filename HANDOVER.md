@@ -232,7 +232,7 @@ san-juan-loteria-angular
 
 ## 9. Pendientes de revisión
 
-- Sustituir logotipo provisional por recurso autorizado.
+- Mantener la identidad académica separada de cualquier distintivo oficial; usar un recurso institucional únicamente si se obtiene autorización expresa.
 - Revisar contenido educativo completo.
 - Ejecutar pruebas adicionales de UI.
 - Tomar capturas reales.

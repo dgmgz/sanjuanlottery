@@ -55,7 +55,7 @@ La revisión no encontró claves, tokens, contraseñas, correos personales, DNI 
 
 ## Limitaciones conscientes
 
-La aplicación es exclusivamente académica: no autentica usuarios, no sincroniza datos, no vende lotería y no realiza cobros. El logotipo es provisional. Las alertas transitivas que pueda mostrar `npm audit` pertenecen principalmente a herramientas locales de desarrollo y quedan documentadas en `KNOWN_ISSUES.md`.
+La aplicación es exclusivamente académica: no autentica usuarios, no sincroniza datos, no vende lotería y no realiza cobros. La identidad gráfica es una interpretación académica, no un distintivo oficial de la Hermandad. Las alertas transitivas que pueda mostrar `npm audit` pertenecen principalmente a herramientas locales de desarrollo y quedan documentadas en `KNOWN_ISSUES.md`.
 
 ## Documentación principal
 

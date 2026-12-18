@@ -118,7 +118,7 @@ src/
     app.config.ts
   assets/
     data/              # JSON ficticios y contenido de lecciones
-    branding/          # Logotipo provisional SVG
+    branding/          # Identidad gráfica académica SVG
 tests/                 # Pruebas Vitest del motor de negocio
   e2e/                 # E2E, WCAG y capturas con Playwright
 docs/                  # Documentación académica y técnica
@@ -145,15 +145,9 @@ La persistencia se realiza en LocalStorage. La acción **Reiniciar demo** del pa
 
 Más detalle en `ARCHITECTURE.md`.
 
-## Sustitución del logotipo provisional
+## Identidad visual
 
-El archivo `src/assets/branding/logo-provisional.svg` es una identidad tipográfica provisional. Para sustituirlo:
-
-1. Sustituir el SVG por el recurso autorizado, preferiblemente vectorial.
-2. Mantener dimensiones aproximadas de 180×48 px o ajustar CSS.
-3. Revisar contraste sobre fondo verde `#173F35`.
-4. Actualizar texto alternativo si cambia el contenido.
-5. Verificar que no se usa ningún escudo oficial sin autorización.
+La interfaz toma como referencia el grana y blanco del hábito tradicional de la Cofradía y utiliza una composición gráfica académica propia; no reproduce el escudo oficial. La portada incorpora una fotografía de San Juan Evangelista de Ocaña con licencia CC BY 3.0. La atribución completa está en `docs/ASSET_ATTRIBUTIONS.md`.
 
 ## Publicación
 
@@ -172,6 +166,7 @@ La rama `main` se despliega automáticamente con GitHub Actions. Consulta `DEPLO
 - `TEST_REPORT.md`
 - `DEPLOYMENT.md`
 - `AI_USAGE.md`
+- `docs/ASSET_ATTRIBUTIONS.md`
 - `KNOWN_ISSUES.md`
 - `CHANGELOG.md`
 - `HANDOVER.md`
@@ -183,4 +178,4 @@ La rama `main` se despliega automáticamente con GitHub Actions. Consulta `DEPLO
 
 ## Uso de inteligencia artificial
 
-El proyecto ha sido generado parcialmente con asistencia de IA conforme a las instrucciones de la actividad. La declaración transparente, el alcance de la revisión humana y las verificaciones realizadas se encuentran en `AI_USAGE.md` y en la memoria académica.
+El proyecto contó con asistencia de IA en distintas fases. La declaración breve y transparente exigida por la actividad se encuentra en `AI_USAGE.md` y en la memoria académica.

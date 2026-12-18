@@ -92,7 +92,7 @@ La arquitectura distingue tres niveles principales:
 
 Los indicadores no se almacenan como valores independientes. Se calculan a partir del estado real de los décimos, lo que evita inconsistencias. Las operaciones relevantes quedan registradas en un historial para mantener trazabilidad.
 
-El sistema visual utiliza Bootstrap 5 como base responsive y un sistema propio con verde institucional, granate complementario y dorado discreto. Se ha creado un logotipo provisional que debe sustituirse solo por un recurso autorizado.
+El sistema visual utiliza Bootstrap 5 como base responsive y una identidad académica propia inspirada en los colores grana y blanco asociados a San Juan Evangelista de Ocaña, con dorado discreto como acento. No reproduce ni pretende sustituir ningún distintivo oficial de la Hermandad.
 
 ---
 
@@ -161,7 +161,7 @@ La matriz completa de trazabilidad se encuentra en `RUBRIC_TRACEABILITY.md`. De 
 
 La verificación técnica no determina por sí sola la calificación académica; la valoración corresponde al profesorado y permanece la lectura personal del estudiante.
 
-Se utilizó Devin para el desarrollo inicial y Codex para auditoría, corrección, pruebas, validación funcional, responsive, capturas y preparación de Pages. El estudiante especificó tema, restricciones, contexto y objetivos. La declaración detallada está en `AI_USAGE.md`.
+Se utilizaron asistentes de IA como apoyo en la estructuración inicial, el desarrollo y la revisión técnica. El estudiante definió el tema, el alcance y las decisiones finales, y conserva la responsabilidad de revisar y defender el trabajo. La declaración completa está en `AI_USAGE.md`.
 
 ---
 

@@ -25,7 +25,7 @@ No quedan errores funcionales conocidos ni bloqueos de entrega. Las listas hist�
 
 ## Limitaciones visuales y de accesibilidad
 
-- El logotipo es provisional.
+- La identidad gráfica es académica y no representa un distintivo oficial de la Hermandad.
 - La auditoría axe-core no equivale a una certificación formal de accesibilidad.
 - Navegación por teclado, foco, contraste y responsive se verificaron en ejecución.
 

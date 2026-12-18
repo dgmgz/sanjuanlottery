@@ -175,7 +175,7 @@
       {
         "heading": "Aplicación al proyecto San Juan",
         "body": [
-          "En San Juan los assets JSON y el logotipo provisional se encuentran bajo src/assets y se copian al build. Los estilos globales importan Bootstrap, Bootstrap Icons y styles.css. El script npm start ejecuta ng serve; npm run build genera una versión de producción en dist; npm test ejecuta pruebas de reglas de negocio con Vitest.",
+          "En San Juan los assets JSON y la identidad gráfica académica se encuentran bajo src/assets y se copian al build. Los estilos globales importan Bootstrap, Bootstrap Icons y styles.css. El script npm start ejecuta ng serve; npm run build genera una versión de producción en dist; npm test ejecuta pruebas de reglas de negocio con Vitest.",
           "En un entorno corporativo puede ser necesario configurar un registry npm interno o certificados, pero el proyecto no contiene credenciales ni configuración corporativa. La variable PATH permite localizar node y npm cuando la instalación no la configura automáticamente; en la mayoría de sistemas modernos no hay que tocarla manualmente."
         ],
         "code": {

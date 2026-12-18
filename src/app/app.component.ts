@@ -11,7 +11,7 @@ import { LotteryStoreService } from './core/services/lottery-store.service';
     <header class="topbar">
       <div class="container-fluid d-flex align-items-center gap-3">
         <a routerLink="/" class="brand" aria-label="Ir al inicio de San Juan">
-          <img src="assets/branding/logo-provisional.svg" alt="SAN JUAN, logotipo provisional" height="42">
+          <img src="assets/branding/logo-provisional.svg" alt="SAN JUAN, identidad académica de gestión de lotería" height="42">
         </a>
         <button class="nav-toggle d-lg-none" type="button" (click)="menuOpen = !menuOpen" [attr.aria-expanded]="menuOpen" aria-controls="main-navigation">
           <i class="bi bi-list" aria-hidden="true"></i> Menú

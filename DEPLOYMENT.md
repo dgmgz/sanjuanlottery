@@ -38,7 +38,7 @@ npm run test:public
    ```
 
 5. Revisar manualmente la aplicación local.
-6. Sustituir el logotipo provisional si se dispone del recurso autorizado.
+6. Confirmar que la identidad académica continúa diferenciada de cualquier distintivo oficial no autorizado.
 7. Completar datos personales y URLs en la memoria.
 
 ## Repositorio definitivo
