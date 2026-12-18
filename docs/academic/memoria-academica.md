@@ -28,7 +28,7 @@
 
 La actividad consiste en investigar y explicar un framework de desarrollo frontend mediante un tutorial navegable y una aplicación de ejemplo. El framework seleccionado ha sido Angular, y ambos elementos se han integrado en una única aplicación web.
 
-El caso práctico elegido es la simulación de la gestión de una campaña de lotería de Navidad inspirada en una necesidad real de digitalización de la Cofradía de San Juan Evangelista de Ocaña. La aplicación no se conecta con sistemas reales ni reproduce una plataforma existente. Todos los vendedores, operaciones e importes acumulados son ficticios.
+El caso práctico elegido nace de un entorno cercano: la campaña de lotería de Navidad vinculada a la Cofradía de San Juan Evangelista de Ocaña. No se trata de aplicar Angular a un ejemplo genérico, sino de explorar cómo una herramienta sencilla podría ayudar a ordenar una actividad comunitaria en la que participan personas, comercios y colaboradores durante varias semanas. La aplicación no se conecta con sistemas reales ni reproduce el funcionamiento interno exacto de la Cofradía; todos los vendedores, operaciones e importes acumulados son ficticios.
 
 Los objetivos del proyecto son:
 
@@ -43,9 +43,15 @@ Los objetivos del proyecto son:
 
 ## 3. Contexto y motivación
 
-La Cofradía organiza una campaña anual de venta de lotería en la que se distribuyen series y décimos entre distintos vendedores. Este contexto ofrece un dominio adecuado para una aplicación frontend porque incluye entidades, reglas de negocio, formularios, tablas, indicadores, navegación y operaciones reversibles.
+San Juan Evangelista forma parte de la identidad de Ocaña desde hace más de tres siglos. La Cofradía es heredera de la antigua Hermandad de Pajes de San Juan Apóstol y Evangelista, cuyas constituciones fueron aprobadas en 1714, y fue rehabilitada en 1946 después de la pérdida de sus enseres durante la guerra. Tiene su sede canónica en la iglesia de Santa María, acompaña al titular en la mañana del Viernes Santo y mantiene como señas visuales el grana y el blanco. También desarrolla actividades de convivencia, asistencia y caridad. Esa continuidad histórica hace que el proyecto no parta solo de una organización, sino de una comunidad local reconocible, la de los «sanjuanitos», sostenida por el trabajo compartido de distintas generaciones.
 
-La motivación académica no ha sido construir un producto comercial, sino demostrar el aprendizaje de Angular mediante un problema realista. El dominio permite explicar de forma natural:
+La lotería de Navidad encaja especialmente bien en este contexto. Además de contribuir a la financiación de actividades, acerca la Cofradía a hermanos, familias, vecinos y establecimientos colaboradores. Detrás de cada décimo hay una relación de confianza: alguien lo recibe para ofrecerlo, otra persona confirma la venta y, al terminar la campaña, hay que saber con claridad qué se ha vendido, qué sigue disponible y qué debe devolverse o reasignarse.
+
+Ahí aparece el problema que inspira la aplicación. Una campaña puede reunir muchas series, cientos de décimos y varios puntos de distribución. Cuando la información se reparte entre anotaciones, mensajes o listados separados, resulta más difícil contestar preguntas muy sencillas: quién tiene cada décimo, cuántos quedan por vender, qué vendedor ha realizado una devolución o si una venta ya fue registrada. Una corrección tardía también puede alterar los totales y obliga a reconstruir lo ocurrido. El riesgo no está únicamente en equivocarse en una cifra, sino en perder tiempo revisando datos, duplicar una asignación o no disponer de una visión común cuando la campaña entra en sus últimos días.
+
+El prototipo convierte ese flujo en un recorrido único y comprensible. Cada décimo pasa por estados controlados: sin asignar, disponible, vendido o devuelto. La aplicación permite asignarlo a un vendedor, registrar o revertir la venta, devolverlo, reasignarlo y conservar un historial de cada cambio. El panel calcula los totales desde el estado real de los décimos, de modo que no sea necesario mantener contadores paralelos. El objetivo no es sustituir el trato personal que da sentido a la campaña, sino reducir la carga de control para dedicar más tiempo a las personas y menos a comprobar listas.
+
+La motivación académica no ha sido construir un producto comercial ni afirmar que estos problemas describen exactamente el procedimiento actual de la Cofradía. Se ha creado una simulación segura que traduce necesidades plausibles de organización en reglas verificables y, al mismo tiempo, permite demostrar el aprendizaje de Angular mediante un caso con significado personal. El dominio permite explicar de forma natural:
 
 - Modelado de entidades con TypeScript.
 - Componentes reutilizables.
@@ -56,7 +62,7 @@ La motivación académica no ha sido construir un producto comercial, sino demos
 - Actualización automática de indicadores.
 - Pruebas de reglas críticas.
 
-El resultado debe entenderse como una simulación educativa independiente y no como una plataforma real de venta.
+El resultado debe entenderse como una simulación educativa independiente y no como una plataforma real de venta. Aun así, el caso aporta una dirección clara: una futura versión autorizada podría incorporar usuarios, almacenamiento seguro, copias de respaldo y controles de protección de datos, conservando la sencillez necesaria para que cualquier colaborador pueda utilizarla.
 
 ---
 
@@ -182,6 +188,7 @@ El resultado está verificado localmente y publicado como aplicación y tutorial
 - Bootstrap. Documentación oficial: https://getbootstrap.com/docs/5.3/getting-started/introduction/
 - GitHub Pages. Documentación oficial: https://docs.github.com/es/pages
 - MDN Web Docs: https://developer.mozilla.org/es/docs/Web
+- Junta de Cofradías de Ocaña. «San Juan Evangelista»: https://www.juntadecofradiasocana.com/portfolio/san-juan-evangelista/
 
 ### Enlaces finales
 
